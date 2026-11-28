@@ -4,7 +4,7 @@ W01-Tue,2026-11-24,Tuesday,14:00-15:30 ET,90,Product Engineering,PE Week 1/24,"P
 W01-Wed,2026-11-25,Wednesday,14:00-15:30 ET,90,AWS,AWS Wk 8 Day 3,Cost vs reliability trade-offs — answer the 4-question artifact (lesson already taught Oct 1),done,2026-11-25,30,logs/aws/2026-11-25-cost-vs-reliability.md: 4 answers + trade-off table + explain-back,,Week 8 Day 4 (confirm title from checklist)
 W01-Thu,2026-11-26,Thursday,14:00-15:30 ET,90,Product Engineering,PE Week 1/24,"Product engineering mindset — Evidence: finish deliverable, review",planned,,,,Possible conflict: Thanksgiving,
 W01-Fri,2026-11-27,Friday,14:00-15:30 ET,90,Cybersecurity,Cyber Wk 7,"Logs vs alerts — answer pending question, then signal vs noise",planned,,,,Possible conflict: Day after Thanksgiving,
-W01-Sat,2026-11-28,Saturday,14:00-15:30 ET,90,Bloopo,,Checkpoint review → work → handoff note,planned,,,,,
+W01-Sat,2026-11-28,Saturday,14:00-15:30 ET,90,Bloopo,,Checkpoint review → work → handoff note,blocked,,,,"Bloopo waiting on app-store review for release approval (user, Nov 28). No Bloopo work possible today.",Resume Saturdays once review result is in
 W02-Mon,2026-11-30,Monday,14:00-15:30 ET,90,Product Engineering,PE Week 2/24,"Customer interviews — Learn: concept + exercises, start artifact",planned,,,,,
 W02-Tue,2026-12-01,Tuesday,14:00-15:30 ET,90,Product Engineering,PE Week 2/24,"Customer interviews — Apply: continue topic, practical application",planned,,,,,
 W02-Wed,2026-12-02,Wednesday,14:00-15:30 ET,90,Robotics,Obstacle-avoiding robot build,Bench-test combined FORWARD/TURN/STOP sketch (wheels lifted) → mount electronics + power,planned,,,,,
